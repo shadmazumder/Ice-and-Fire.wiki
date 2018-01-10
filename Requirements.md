@@ -4,11 +4,6 @@ Api Documentation: [Api doc](https://anapioficeandfire.com/Documentation)
 
 The app will consists of total 6 screen. Listed bellow:
 * **Home screen** An intro screen with Game of Thrones logo.
-![Home](https://ibb.co/bxF1mm)
+![Home](https://drive.google.com/open?id=1NccRQO2svb06nBVC1C2mLHgpLum30u_I)
 
-https://ibb.co/i9adXR
-https://ibb.co/iRKSRm
-https://ibb.co/mZu5CR
-https://ibb.co/iaTXsR
-https://ibb.co/dzESRm
  
