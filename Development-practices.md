@@ -1,0 +1,2 @@
++ **Branch name** Please name the branch according the issue/bug ID. Format `issue-issueID`, where `issue` is the type of task, `issue` can be replaced by `bug` if the task is related with a bug.    
+Crating a branch for [issue #1](https://github.com/shadmazumder/Ice-and-Fire/issues/1) the format will be `git branch issue-1`
