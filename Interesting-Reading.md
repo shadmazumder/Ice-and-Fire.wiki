@@ -2,4 +2,4 @@
 
 [Awesome React Native](http://www.awesome-react-native.com/)
 
-['npm' vs 'yarn' commands](https://yarnpkg.com/lang/en/docs/migrating-from-npm/)
+[**npm** vs **yarn** commands](https://yarnpkg.com/lang/en/docs/migrating-from-npm/)
