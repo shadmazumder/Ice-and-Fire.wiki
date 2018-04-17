@@ -1,4 +1,4 @@
-### Slide 2
+### Slide Why How
 **Why !!!**
 * You want to develop mobile apps.
 * You also want to write code once, runs everywhere.
@@ -15,3 +15,15 @@ My reasons:
 * Choose RN because FB is behind this.
 
 **How !!!**
++ To make an utility app which will have the typical app behaviour
+1. A sample dynamic UI, updated after state changes.
+2. Some business logic.
+3. Some api calling.
+
+Meets **Fire And Ice**
+
+### Slide How about some Confident
+
+### Problem we faced
++ State management [Details](https://github.com/shadmazumder/Ice-and-Fire/blob/slides/Slide.md#challange-component-lifecycle-related-issue).
+
