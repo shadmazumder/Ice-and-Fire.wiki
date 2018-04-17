@@ -24,6 +24,6 @@ Meets **Fire And Ice**
 
 ### Slide How about some Confident
 
-### Problem we faced
+### Slide Problem we faced
 + State management [Details](https://github.com/shadmazumder/Ice-and-Fire/blob/slides/Slide.md#challange-component-lifecycle-related-issue).
 
