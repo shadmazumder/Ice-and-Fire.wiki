@@ -22,3 +22,10 @@ Meets **Fire And Ice**
 ### Slide Problem we faced
 + State management [Details](https://github.com/shadmazumder/Ice-and-Fire/blob/slides/Slide.md#challange-component-lifecycle-related-issue).
 
+### Cool tools for design
++ Using Flex, Xml based UI git conflict on native is absence when a big team is working
++ Child lay-outing from parent.
++ Device compatibility 
++ Easy to learn
++ Less code to make a UI up and running.
+
