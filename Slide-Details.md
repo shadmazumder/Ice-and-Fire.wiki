@@ -1,18 +1,13 @@
 ### Slide Why How
 **Why !!!**
 * You want to develop mobile apps.
-* You also want to write code once, runs everywhere.
 * You are a JS guy, Just awesome for you.
 * Close to native feel
+* You also want to write code once, runs everywhere. React is more generic than other platforms. (because of you can use same implementation for both front-end and back end. And also if you are a react guy, you can simple change easily and you have no need to wait for back-end guy.) 
+* New developer on-boarding is easier than other platforms. 
 * Cordova, Phonegap, Titanium etc don't have something close to switching native to RN and vice-versa.
-* etc...
-
-My reasons:
 * I wanted to know how does it feels on developing app on cross platform !!! I am a native app developer.
-* Why do people choose cross platform over native !!!
-* Whats difficulties & benefits I will face if not done on native.
-* To tell/discuss/suggest people about native and cross platform.
-* Choose RN because FB is behind this.
+* Choose RN because FB is behind this(facebook app android, ios and web, instagram).
 
 **How !!!**
 + To make an utility app which will have the typical app behaviour
