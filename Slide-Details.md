@@ -18,8 +18,14 @@
 Meets **Fire And Ice**
 
 ### Slide How We Used Redux
-+ We use redux to manage state overall the system, ie centralised datacenter.
-+ We use actions to dispatch any activity and use reducer to fetch data based on that
+We use redux to manage state overall the system, ie centralised database.
+Component subscribe to the state under specific key.
+
++ We dispatches action based on user action, ie tap.
++ The action eventually calls the api and gets the payload.
++ Reducer validate the payload.
++ The the Store is updated through the new payload.
++ Component gets updated based on that state, as it is subscribe for the specific key.
 + From View to View, we transfer data using redux.
 
 ### Slide How about some Confident
