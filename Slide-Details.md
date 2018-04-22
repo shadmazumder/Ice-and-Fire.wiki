@@ -17,6 +17,11 @@
 
 Meets **Fire And Ice**
 
+### Slide How We Used Redux
++ We use redux to manage state overall the system, ie centralised datacenter.
++ We use actions to dispatch any activity and use reducer to fetch data based on that
++ From View to View, we transfer data using redux.
+
 ### Slide How about some Confident
 
 ### Slide Problem we faced
