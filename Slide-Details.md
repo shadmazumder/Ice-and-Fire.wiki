@@ -9,12 +9,6 @@
 * Choose RN because FB is behind this(facebook app android, ios and web, instagram).
 * Hot reloading.
 
-**How !!!**
-+ To make an utility app which will have the typical app behaviour
-1. A sample dynamic UI, updated after state changes.
-2. Some business logic.
-3. Some api calling.
-
 Meets **Fire And Ice**
 
 ### Slide How We Used Redux
@@ -39,4 +33,19 @@ Component subscribe to the state under specific key.
 + Device compatibility 
 + Easy to learn
 + Less code to make a UI up and running.
+
+### Life...
+Each component has lifecycle methods
+We faced challenge for reusable component
+Due to redux, when we used same component for showing different details views, it was showing only first item.
+We resolved it “componentDidUnmount”
+
+
+Slide 1 to 4 @musa
+Demo @rayhan
+Slide 5 to 8 @shuvro
+Slide 9 to 11 and 12/2 @arnab
+slide 12/2 to 16 @rayhan
+slide @14 @all.
+
 
