@@ -5,7 +5,6 @@
 * Close to native feel
 * You also want to write code once, runs everywhere. React is more generic than other platforms. (because of you can use same implementation for both front-end and back end. And also if you are a react guy, you can simple change easily and you have no need to wait for back-end guy.) 
 * New developer on-boarding is easier than other platforms. 
-* Cordova, Phonegap, Titanium etc don't have something close to switching native to RN and vice-versa.
 * I wanted to know how does it feels on developing app on cross platform !!! I am a native app developer.
 * Choose RN because FB is behind this(facebook app android, ios and web, instagram).
 
