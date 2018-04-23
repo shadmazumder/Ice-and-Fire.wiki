@@ -7,6 +7,7 @@
 * New developer on-boarding is easier than other platforms. 
 * I wanted to know how does it feels on developing app on cross platform !!! I am a native app developer.
 * Choose RN because FB is behind this(facebook app android, ios and web, instagram).
+* Hot reloading.
 
 **How !!!**
 + To make an utility app which will have the typical app behaviour
