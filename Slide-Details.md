@@ -22,11 +22,6 @@ Component subscribe to the state under specific key.
 + Component gets updated based on that state, as it is subscribe for the specific key.
 + From View to View, we transfer data using redux.
 
-### Slide How about some Confident
-
-### Slide Problem we faced
-+ State management [Details](https://github.com/shadmazumder/Ice-and-Fire/blob/slides/Slide.md#challange-component-lifecycle-related-issue).
-
 ### Cool tools for design
 + Using Flex, Xml based UI git conflict on native is absence when a big team is working
 + Child lay-outing from parent.
@@ -34,7 +29,7 @@ Component subscribe to the state under specific key.
 + Easy to learn
 + Less code to make a UI up and running.
 
-### Life...
+### challenges
 Each component has lifecycle methods
 We faced challenge for reusable component
 Due to redux, when we used same component for showing different details views, it was showing only first item.
